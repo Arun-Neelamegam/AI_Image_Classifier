@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/mlruns/0/c117e663559d45ab82a80870eb1bde1d/artifacts
+end_time: 1777898271916
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: c117e663559d45ab82a80870eb1bde1d
+run_name: funny-sow-812
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777897918919
+status: 3
+tags: []
+user_id: Arun Neelamegam

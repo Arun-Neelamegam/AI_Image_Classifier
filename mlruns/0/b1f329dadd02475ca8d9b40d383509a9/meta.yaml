@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/mlruns/0/b1f329dadd02475ca8d9b40d383509a9/artifacts
+end_time: 1777882413294
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: b1f329dadd02475ca8d9b40d383509a9
+run_name: dashing-yak-992
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777882060678
+status: 3
+tags: []
+user_id: Arun Neelamegam
